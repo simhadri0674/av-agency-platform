@@ -1,0 +1,224 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+@layer base {
+  :root {
+    --background: 222 47% 5%;
+    --foreground: 210 40% 98%;
+    --card: 222 40% 7%;
+    --card-foreground: 210 40% 98%;
+    --primary: 263 70% 58%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 222 40% 10%;
+    --secondary-foreground: 210 40% 90%;
+    --muted: 222 40% 10%;
+    --muted-foreground: 215 20% 55%;
+    --accent: 190 90% 45%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 222 40% 14%;
+    --input: 222 40% 12%;
+    --ring: 263 70% 58%;
+    --radius: 0.75rem;
+  }
+  .light {
+    --background: 205 40% 97%; /* soft sky-blue off-white */
+    --foreground: 220 18% 12%; /* slightly deeper text for contrast */
+    --card: 210 40% 98%;
+    --card-foreground: 220 18% 12%;
+    --primary: 213 90% 56%; /* sky-blue primary */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 220 18% 12%;
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 46%;
+    --accent: 195 90% 55%; /* cyan accent */
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 214 32% 88%;
+    --input: 214 32% 91%;
+    --ring: 213 100% 62%;
+    --radius: 0.75rem;
+  }
+
+.light .hero-bg {
+  background: radial-gradient(circle at top, rgba(59,130,246,0.18), transparent 34%),
+              radial-gradient(circle at 80% 20%, rgba(56,189,248,0.12), transparent 35%),
+              linear-gradient(180deg, #ffffff 0%, #f0f9ff 55%, #f8fbff 100%);
+}
+
+.light .hero-pill {
+  background-color: rgba(56, 189, 248, 0.14);
+  border-color: rgba(56, 189, 248, 0.3);
+  color: #0f172a;
+}
+
+.light .hero-pill .lucide {
+  color: #0f172a;
+}
+
+.light .hero-pill-card {
+  border-color: rgba(56, 189, 248, 0.18) !important;
+  background-image: linear-gradient(135deg, rgba(56, 189, 248, 0.16), rgba(255,255,255,0.95));
+  box-shadow: 0 25px 70px rgba(56, 189, 248, 0.08);
+}
+
+.light .hero-pill-card .text-white {
+  color: #0f172a !important;
+}
+
+.light .hero-pill-card .bg-white\/20 {
+  background-color: rgba(255,255,255,0.26) !important;
+}
+
+.light .section-bg {
+  background: linear-gradient(180deg, #ffffff 0%, #eff6ff 50%, #f8fbff 100%);
+}
+
+.light .nav-blur {
+  background: rgba(255,255,255,0.85);
+  backdrop-filter: blur(16px);
+  border-color: rgba(59,130,246,0.15);
+  box-shadow: 0 0 30px rgba(59,130,246,0.08);
+}
+
+.light .terminal-bg {
+  background: #f8fbff;
+  border-color: rgba(56,189,248,0.2);
+}
+
+.light .bg-dark-surface { background: rgba(248,250,252,0.65); }
+.light .bg-dark-card { background: rgba(255,255,255,0.95); }
+
+.light [class*="bg-[#0A0A1B]"] { background-color: #eef9ff !important; }
+.light [class*="bg-[#0A0A1B]/"] { background-color: #eef9ff !important; }
+.light [class*="bg-[#0D1117]"] { background-color: #ffffff !important; }
+.light [class*="bg-[#0D1117]/"] { background-color: rgba(255,255,255,0.98) !important; }
+.light [class*="bg-[#111827]"] { background-color: #f8fbff !important; }
+.light [class*="bg-[#111827]/"] { background-color: rgba(248,250,252,0.95) !important; }
+.light [class*="bg-[#161B22]"] { background-color: #f8fbff !important; }
+.light [class*="bg-white/5"] { background-color: rgba(14,165,233,0.04) !important; }
+.light [class*="hover:bg-white/5"]:hover { background-color: rgba(14,165,233,0.06) !important; }
+.light [class*="text-white"] { color: hsl(var(--foreground)) !important; }
+.light [class*="text-gray-300"] { color: #475569 !important; }
+.light [class*="text-gray-400"] { color: #6b7280 !important; }
+.light [class*="text-gray-500"] { color: #6b7280 !important; }
+.light [class*="border-white/5"] { border-color: rgba(99,102,241,0.08) !important; }
+.light [class*="border-white/10"] { border-color: rgba(99,102,241,0.12) !important; }
+.light [class*="border-white/20"] { border-color: rgba(99,102,241,0.16) !important; }
+.light [class*="bg-black/30"] { background-color: rgba(14,165,233,0.06) !important; }
+.light [class*="bg-white/10"] { background-color: rgba(14,165,233,0.06) !important; }
+.light [class*="bg-white/20"] { background-color: rgba(14,165,233,0.08) !important; }
+.light [class*="bg-white/30"] { background-color: rgba(14,165,233,0.1) !important; }
+.light [class*="text-gray-200"] { color: #475569 !important; }
+.light [class*="text-gray-600"] { color: #475569 !important; }
+.light [class*="text-gray-700"] { color: #374151 !important; }
+
+/* Missing dark section backgrounds */
+.light [class*="bg-[#060610]"] { background-color: #f0f9ff !important; }
+.light [class*="bg-[#08081A]"] { background-color: #eef9ff !important; }
+.light [class*="bg-[#0A0E17]"] { background-color: #f8fbff !important; }
+.light [class*="bg-[#0D0D20]"] { background-color: rgba(255,255,255,0.95) !important; }
+.light [class*="bg-[#1A2332]"] { background-color: #e0f2fe !important; }
+
+/* Avatar ring border fix */
+.light [class*="border-[#0A0A1B]"] { border-color: #e0f2fe !important; }
+
+/* Outline button fix in light mode */
+.light [class*="border-gray-700"] { border-color: #cbd5e1 !important; }
+.light [class*="text-gray-300"] { color: #475569 !important; }
+
+/* bolder headings and adjusted text-gradient for light mode */
+.light h1,
+.light h2,
+.light h3 {
+  color: hsl(var(--foreground));
+  font-weight: 900;
+  letter-spacing: -0.02em;
+}
+
+.light .text-gradient {
+  background: linear-gradient(135deg, #7c3aed 0%, #06b6d4 40%, #0ea5e9 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.light .text-gradient-cyan {
+  background: linear-gradient(135deg, #0891b2 0%, #7c3aed 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+}
+
+@layer base {
+  * { @apply border-border; }
+  html { scroll-behavior: smooth; }
+  body { @apply bg-background text-foreground font-sans antialiased; }
+}
+
+@layer utilities {
+  .text-gradient {
+    background: linear-gradient(135deg, #a855f7 0%, #7c3aed 40%, #06b6d4 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .text-gradient-cyan {
+    background: linear-gradient(135deg, #06b6d4 0%, #8b5cf6 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .card-glow {
+    border: 1px solid rgba(124, 58, 237, 0.25);
+    box-shadow: 0 0 30px rgba(124, 58, 237, 0.08), inset 0 1px 0 rgba(255,255,255,0.05);
+    transition: all 0.3s ease;
+  }
+  .card-glow:hover {
+    border-color: rgba(124, 58, 237, 0.5);
+    box-shadow: 0 0 50px rgba(124, 58, 237, 0.2), inset 0 1px 0 rgba(255,255,255,0.08);
+    transform: translateY(-2px);
+  }
+  .card-cyan-glow {
+    border: 1px solid rgba(6, 182, 212, 0.2);
+    box-shadow: 0 0 30px rgba(6, 182, 212, 0.06);
+    transition: all 0.3s ease;
+  }
+  .card-cyan-glow:hover {
+    border-color: rgba(6, 182, 212, 0.4);
+    box-shadow: 0 0 50px rgba(6, 182, 212, 0.15);
+    transform: translateY(-2px);
+  }
+  .bg-dark-surface { background: rgba(13, 17, 23, 0.8); }
+  .bg-dark-card { background: rgba(17, 24, 39, 0.9); }
+  .glow-purple { box-shadow: 0 0 60px rgba(124, 58, 237, 0.3); }
+  .glow-cyan { box-shadow: 0 0 60px rgba(6, 182, 212, 0.3); }
+  .hero-bg {
+    background: radial-gradient(ellipse 80% 60% at 50% -10%, rgba(124,58,237,0.25) 0%, transparent 70%),
+                radial-gradient(ellipse 60% 40% at 80% 60%, rgba(6,182,212,0.12) 0%, transparent 60%),
+                linear-gradient(180deg, #0A0A1B 0%, #0D0D2B 50%, #080812 100%);
+  }
+  .section-bg { background: linear-gradient(180deg, #080812 0%, #0A0A1B 50%, #080812 100%); }
+  .cta-gradient { background: linear-gradient(135deg, #4C1D95 0%, #7C3AED 40%, #0E7490 100%); }
+  .nav-blur { background: rgba(10, 10, 27, 0.85); backdrop-filter: blur(16px); }
+  .terminal-bg { background: #0D1117; border: 1px solid rgba(124,58,237,0.3); }
+  .poc-img-placeholder {
+    background: linear-gradient(135deg, rgba(124,58,237,0.3) 0%, rgba(6,182,212,0.2) 100%);
+    display: flex; align-items: center; justify-content: center;
+  }
+}
+
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: #080812; }
+::-webkit-scrollbar-thumb { background: #4C1D95; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #7C3AED; }
+
+::selection { background: rgba(124, 58, 237, 0.3); color: #F9FAFB; }
